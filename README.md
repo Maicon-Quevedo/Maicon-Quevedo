@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Maicon Quevedo 👋</h1>
 
 <p align="center">
-  Estudante de [SEU CURSO] na PUCPR · Paraná, Brasil 🇧🇷<br>
+  Estudante de Engenharia de Software na PUCPR · Paraná, Brasil 🇧🇷<br>
   <b>Em busca de estágio / primeira oportunidade em tecnologia</b>
 </p>
 
