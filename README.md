@@ -53,7 +53,7 @@ Aprendo na prática: crio projetos, erro, corrijo e documento o que fiz.
 Fico feliz em trocar ideias sobre tecnologia, projetos e oportunidades.
 
 - LinkedIn: [in/maicon-quevedo](https://www.linkedin.com/in/maicon-quevedo/)
-- E-mail: [SEU E-MAIL]
+- E-mail: quevedomaicon8@gmail.com
 
 <!--
 OPCIONAL (adicione depois de ter mais atividade):
